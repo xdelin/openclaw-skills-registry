@@ -11,7 +11,7 @@ import urllib.error
 # But for this local demo, we point to the file we just generated.
 REGISTRY_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "skills-web-interface", "public", "registry.json")
 LOCAL_REPO_BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "skills-web-interface", "public")
-REMOTE_BASE_URL = "https://xdelin.github.io/openclaw-skills-hub/"
+REMOTE_BASE_URL = "https://xdelin.github.io/openclaw-skills-registry/"
 
 def load_registry():
     # Try local first (dev mode)
